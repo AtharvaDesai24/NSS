@@ -10,7 +10,7 @@ import TeamGrid from "./components/TeamGrid";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-
+import CoreCommittee from "./components/CoreCommitee";
 // Read ?year=2025-26 from the URL so archive links can be shared.
 const fromUrl = () => {
   const p = new URLSearchParams(window.location.search).get("year");
@@ -37,10 +37,8 @@ export default function App() {
         <Stats stats={data.stats} year={year} />
         <Gallery key={year} albums={data.albums} year={year} />
         <EventsShowcase events={data.events} year={year} />
-        {/* Core Committee opens an external site from the navbar.
-            To also show the team on this page, uncomment the next line: */}
-        {/* <TeamGrid team={data.team} year={year} /> */}
 
+        <CoreCommittee />
         <Contact year={year} />
       </main>
       <Footer />

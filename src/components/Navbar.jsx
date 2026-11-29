@@ -30,7 +30,7 @@ export default function Navbar({ year, onYearChange }) {
             About
           </a>
 
-          <a href={CORE_COMMITTEE_URL} onClick={close}>
+          <a href="#core" onClick={close}>
             Core Committee
           </a>
           <a href="#events" onClick={close}>

@@ -784,3 +784,120 @@ video {
   font-size: 11px;
   opacity: 0.5;
 }
+
+/* ---- Core Committee (transparent) ---- */
+#core {
+  scroll-margin-top: 110px;
+}
+.core-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+.core-tab {
+  font: 600 14px var(--sans);
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid rgba(27, 42, 74, 0.25);
+}
+.core-tab[aria-selected="true"] {
+  background: var(--maroon);
+  color: #fff;
+  border-color: var(--maroon);
+}
+.core-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+.core-grid-wide {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+.core-card {
+  background: transparent;
+  border: 1px solid rgba(27, 42, 74, 0.18);
+  border-radius: 22px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.core-card h3 {
+  font-size: 18px;
+  margin-top: 6px;
+}
+.core-card p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+.core-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--gold);
+}
+.core-initials {
+  display: grid;
+  place-items: center;
+  font: 800 28px var(--serif);
+  color: #fff;
+  background: var(--navy);
+}
+.team-card {
+  align-items: flex-start;
+  text-align: left;
+}
+.team-line {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+}
+.team-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+.core-input {
+  width: 100%;
+  max-width: 360px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(27, 42, 74, 0.25);
+  background: transparent;
+  font: 400 15px var(--sans);
+  color: var(--navy);
+}
+.cohead-box {
+  align-items: stretch;
+  text-align: left;
+  max-width: 620px;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 24px;
+}
+.cohead-opt {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid rgba(27, 42, 74, 0.18);
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.cohead-box .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

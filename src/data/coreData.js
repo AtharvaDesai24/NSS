@@ -1,0 +1,157 @@
+// Add a photo path (e.g. "/core/satyajeet.jpg") to show a photo. Without one, initials are shown.
+export const CORE = [
+  {
+    role: "President",
+    name: "Satyajeet Chadchankar",
+    branch: "Mechanical Engineering",
+    year: "Third Year",
+    photo: "",
+  },
+  {
+    role: "Secretary",
+    name: "Chakradhar Hambarde",
+    branch: "Electronics & Telecommunication Engineering",
+    year: "Final Year",
+    photo: "",
+  },
+  {
+    role: "Joint Secretary",
+    name: "Jay Bari",
+    branch: "Artificial Intelligence & Data Science",
+    year: "Third Year",
+    photo: "",
+  },
+  {
+    role: "Treasurer",
+    name: "Atharv Desai",
+    branch: "Information Technology",
+    year: "Third Year",
+    photo: "",
+  },
+  {
+    role: "Joint Treasurer",
+    name: "Atharv Bhalerao",
+    branch: "Computer Engineering",
+    year: "First Year",
+    photo: "",
+  },
+  {
+    role: "Member",
+    name: "Anuja Patil",
+    branch: "Artificial Intelligence & Data Science",
+    year: "Final Year",
+    photo: "",
+  },
+  {
+    role: "Member",
+    name: "Prathmesh Borse",
+    branch: "Mechanical Engineering",
+    year: "Final Year",
+    photo: "",
+  },
+];
+export const TEAMS = [
+  {
+    dept: "Documentation & Record",
+    head: "Pradeep Kawade",
+    members: [
+      "Saniya Mujawar",
+      "Varesh Wankhede",
+      "Chaitanya Kulkarni",
+      "Shalvi Kashid",
+      "Kunal Bijjamwar",
+      "Geet Sancheti",
+    ],
+  },
+  {
+    dept: "Social Media & Photography",
+    head: "Prasad Rathod",
+    members: [
+      "Ayush Deshmukh",
+      "Sujal Kadam",
+      "Shreya Dalvi",
+      "Vishal Rindhe",
+      "Swara Kulkarni",
+      "Jinesh Lunawat",
+    ],
+  },
+  {
+    dept: "Logistics & Operations",
+    head: "Shivam Patil",
+    members: [
+      "Sagar Dhavale",
+      "Atharva Pawar",
+      "Piyush Langhe",
+      "Trisha Bhadane",
+    ],
+  },
+  {
+    dept: "Event & Programme",
+    head: "Vivek Dere",
+    members: [
+      "Vedant Pawar",
+      "Prathmesh Kulkarni",
+      "Sujal Morde",
+      "Ganesh Nagare",
+      "Avishkar Shinde",
+      "Akansha Chelkar",
+      "Diksha Tadkal",
+    ],
+  },
+  {
+    dept: "Creativity & Designing",
+    head: "Sharvari Patil",
+    members: [
+      "Anagha Dhamale",
+      "Trupti Wankhede",
+      "Vedant Falke",
+      "Samiksha Bhandare",
+      "Vaidehi Patil",
+      "Swapnil Budage",
+    ],
+  },
+  {
+    dept: "Communication & Anchoring",
+    head: "Grisha Chopda",
+    members: [
+      "Aishwarya Wazulkar",
+      "Krishna Ambhore",
+      "Nihal Naik",
+      "Aishwarya Choudhari",
+      "Lakshnya Patil",
+      "Shreya Ghate",
+    ],
+  },
+  {
+    dept: "Discipline & Coordination",
+    head: "Omkar Tambile",
+    members: [
+      "Swaraya Chandorkar",
+      "Shivraj Pingale",
+      "Vedant Chandgude",
+      "Vinit Dhake",
+    ],
+  },
+  {
+    dept: "Sports & Activities",
+    head: "Aditya Magar",
+    members: ["Vishodhan Dhole", "Suraj Sudrik", "Vedant Pawar (S.Y.)"],
+  },
+  {
+    dept: "Community & Outreach",
+    head: "Gaurhari Tekale",
+    members: [
+      "Anushka Shelar",
+      "Yash Patil",
+      "Anushka Ahire",
+      "Vaishnavi Dhumak",
+      "Ruchita Sontakke",
+      "Parth Pande",
+    ],
+  },
+  {
+    dept: "Female Representative",
+    head: "Pranali Thorat",
+    members: ["Srishti Tiwari"],
+  },
+];
