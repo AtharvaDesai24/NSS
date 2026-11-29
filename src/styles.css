@@ -901,3 +901,73 @@ video {
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+/* ===== Mobile polish ===== */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+section[id] {
+  scroll-margin-top: 100px;
+} /* anchors no longer hide under the sticky navbar */
+.footer {
+  padding-bottom: calc(48px + env(safe-area-inset-bottom, 0px));
+}
+
+@media (max-width: 600px) {
+  section[id] {
+    scroll-margin-top: 130px;
+  } /* navbar is taller on phones */
+  .glass {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .aurora span {
+    animation: none;
+  } /* smoother scrolling, less battery use */
+
+  /* 16px inputs stop iPhones zooming in when you tap a field */
+  .year-select,
+  .core-input,
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 16px;
+  }
+  .core-input {
+    max-width: 100%;
+  }
+
+  /* Core Committee tabs fill the width */
+  .core-tabs {
+    gap: 6px;
+  }
+  .core-tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+  .core-grid,
+  .core-grid-wide {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .team-card {
+    grid-column: 1 / -1;
+  } /* team cards use the full width */
+  .core-card {
+    padding: 16px 12px;
+  }
+  .core-photo {
+    width: 80px;
+    height: 80px;
+  }
+  .core-card h3 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .core-grid {
+    grid-template-columns: 1fr;
+  }
+}

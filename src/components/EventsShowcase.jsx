@@ -9,7 +9,8 @@ export default function EventsShowcase({ events, year }) {
         <div
           className="grid-4"
           style={{
-            gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
+            gridTemplateColumns:
+              "repeat(auto-fill, minmax(min(300px, 100%), 1fr))",
           }}
         >
           {events.map((e) => (
