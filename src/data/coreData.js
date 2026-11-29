@@ -23,7 +23,7 @@ export const CORE = [
   },
   {
     role: "Treasurer",
-    name: "Atharv Desai",
+    name: "Atharva Desai",
     branch: "Information Technology",
     year: "Third Year",
     photo: "",
@@ -54,11 +54,11 @@ export const TEAMS = [
   {
     dept: "Documentation & Record",
     head: "Pradeep Kawade",
+    coHead: "Shalvi Kashid",
     members: [
       "Saniya Mujawar",
       "Varesh Wankhede",
       "Chaitanya Kulkarni",
-      "Shalvi Kashid",
       "Kunal Bijjamwar",
       "Geet Sancheti",
     ],
@@ -66,8 +66,8 @@ export const TEAMS = [
   {
     dept: "Social Media & Photography",
     head: "Prasad Rathod",
+    coHead: "Ayush Deshmukh",
     members: [
-      "Ayush Deshmukh",
       "Sujal Kadam",
       "Shreya Dalvi",
       "Vishal Rindhe",
@@ -76,18 +76,27 @@ export const TEAMS = [
     ],
   },
   {
+    dept: "Communication & Anchoring",
+    head: "Grisha Chopda",
+    coHead: "Lakshnya Patil",
+    members: [
+      "Aishwarya Wazulkar",
+      "Krishna Ambhore",
+      "Nihal Naik",
+      "Aishwarya Choudhari",
+      "Shreya Ghate",
+    ],
+  },
+  {
     dept: "Logistics & Operations",
     head: "Shivam Patil",
-    members: [
-      "Sagar Dhavale",
-      "Atharva Pawar",
-      "Piyush Langhe",
-      "Trisha Bhadane",
-    ],
+    coHead: "Sagar Dhavale",
+    members: ["Atharva Pawar", "Piyush Langhe", "Trisha Bhadane"],
   },
   {
     dept: "Event & Programme",
     head: "Vivek Dere",
+    coHead: "Prathmesh Kulkarni",
     members: [
       "Vedant Pawar",
       "Prathmesh Kulkarni",
@@ -101,8 +110,8 @@ export const TEAMS = [
   {
     dept: "Creativity & Designing",
     head: "Sharvari Patil",
+    coHead: "Anagha Dhamale",
     members: [
-      "Anagha Dhamale",
       "Trupti Wankhede",
       "Vedant Falke",
       "Samiksha Bhandare",
@@ -110,38 +119,24 @@ export const TEAMS = [
       "Swapnil Budage",
     ],
   },
-  {
-    dept: "Communication & Anchoring",
-    head: "Grisha Chopda",
-    members: [
-      "Aishwarya Wazulkar",
-      "Krishna Ambhore",
-      "Nihal Naik",
-      "Aishwarya Choudhari",
-      "Lakshnya Patil",
-      "Shreya Ghate",
-    ],
-  },
+
   {
     dept: "Discipline & Coordination",
     head: "Omkar Tambile",
-    members: [
-      "Swaraya Chandorkar",
-      "Shivraj Pingale",
-      "Vedant Chandgude",
-      "Vinit Dhake",
-    ],
+    coHead: "Vinit Dhake",
+    members: ["Swaraya Chandorkar", "Shivraj Pingale", "Vedant Chandgude"],
   },
   {
     dept: "Sports & Activities",
     head: "Aditya Magar",
-    members: ["Vishodhan Dhole", "Suraj Sudrik", "Vedant Pawar (S.Y.)"],
+    coHead: "Suraj Sudrik",
+    members: ["Vishodhan Dhole", "Vedant Pawar (S.Y.)"],
   },
   {
     dept: "Community & Outreach",
     head: "Gaurhari Tekale",
+    coHead: "Anushka Shelar",
     members: [
-      "Anushka Shelar",
       "Yash Patil",
       "Anushka Ahire",
       "Vaishnavi Dhumak",
@@ -152,6 +147,7 @@ export const TEAMS = [
   {
     dept: "Female Representative",
     head: "Pranali Thorat",
-    members: ["Srishti Tiwari"],
+    coHead: "Srishti Tiwari",
+    members: [],
   },
 ];

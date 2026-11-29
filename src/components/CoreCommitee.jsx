@@ -7,32 +7,25 @@ const initials = (n) =>
     .slice(0, 2)
     .map((w) => w[0])
     .join("");
+
 const TABS = [
   ["core", "Core Committee"],
   ["teams", "Teams"],
-  ["cohead", "Co-Head Selection"],
 ];
 
 export default function CoreCommittee() {
   const [tab, setTab] = useState("core");
   const [q, setQ] = useState("");
-  const [coHeads, setCoHeads] = useState({});
-  const [dept, setDept] = useState("");
-  const [choice, setChoice] = useState("");
-  const [msg, setMsg] = useState("");
 
-  const team = TEAMS.find((t) => t.dept === dept);
   const k = q.trim().toLowerCase();
   const shown = TEAMS.filter(
     (t) =>
-      !k || [t.dept, t.head, ...t.members].join("|").toLowerCase().includes(k),
+      !k ||
+      [t.dept, t.head, t.coHead || "", ...t.members]
+        .join("|")
+        .toLowerCase()
+        .includes(k),
   );
-
-  const confirm = () => {
-    setCoHeads({ ...coHeads, [dept]: choice });
-    setMsg(`Co-Head for ${dept} set to ${choice}`);
-    setChoice("");
-  };
 
   return (
     <section className="container section" id="core">
@@ -91,82 +84,31 @@ export default function CoreCommittee() {
           <div className="core-grid core-grid-wide">
             {shown.map((t) => (
               <article className="core-card team-card" key={t.dept}>
-                <span className="eyebrow">{t.members.length + 1} members</span>
+                <span className="eyebrow">
+                  {(t.members || []).length + 1} members
+                </span>
                 <h3>{t.dept}</h3>
+
                 <div className="team-line">
-                  <span className="badge">Head</span> {t.head}
+                  {t.head} <span className="badge">Head</span>
                 </div>
-                {coHeads[t.dept] && (
+                {t.coHead && (
                   <div className="team-line">
-                    <span className="badge gold">Co-Head</span>{" "}
-                    {coHeads[t.dept]}
+                    {t.coHead} <span className="badge gold">Co-Head</span>
                   </div>
                 )}
                 <ul className="team-list">
-                  {t.members.map((n) => (
-                    <li key={n}>{n}</li>
-                  ))}
+                  {(t.members || [])
+                    .filter((n) => n !== t.coHead)
+                    .map((n) => (
+                      <li key={`${t.dept}-${n}`}>{n}</li>
+                    ))}
                 </ul>
               </article>
             ))}
             {shown.length === 0 && <p>No team or member matches “{q}”.</p>}
           </div>
         </>
-      )}
-
-      {tab === "cohead" && (
-        <div className="core-card cohead-box">
-          <h3>Choose a co-head</h3>
-          <select
-            className="core-input"
-            aria-label="Select team"
-            value={dept}
-            onChange={(e) => {
-              setDept(e.target.value);
-              setChoice("");
-              setMsg("");
-            }}
-          >
-            <option value="">Choose a team…</option>
-            {TEAMS.map((t) => (
-              <option key={t.dept} value={t.dept}>
-                {t.dept}
-              </option>
-            ))}
-          </select>
-
-          {team && (
-            <>
-              <p>
-                Team head: <b>{team.head}</b>. Pick one member as co-head.
-              </p>
-              {team.members.map((n) => (
-                <label className="cohead-opt" key={n}>
-                  <input
-                    type="radio"
-                    name="cohead"
-                    checked={choice === n}
-                    onChange={() => setChoice(n)}
-                  />
-                  {n}
-                  {coHeads[dept] === n ? " (current co-head)" : ""}
-                </label>
-              ))}
-              <button
-                className="btn btn-primary"
-                disabled={!choice}
-                onClick={confirm}
-              >
-                Confirm co-head
-              </button>
-            </>
-          )}
-          {msg && (
-            <p role="status">
-              <b>{msg}</b>
-            </p>
-          )}
-        </div>
       )}
     </section>
   );
